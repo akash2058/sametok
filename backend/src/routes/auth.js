@@ -3,10 +3,24 @@ const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const User = require('../models/User');
 
-const sign = user =>
-  jwt.sign({ id: user._id, username: user.username }, process.env.JWT_SECRET, {
-    expiresIn: '7d',
-  });
+
+const sign = user => {
+  if (!process.env.JWT_SECRET) {
+    throw new Error('JWT_SECRET is missing from environment variables');
+  }
+
+  return jwt.sign(
+    {
+      id: user._id.toString(),
+      username: user.username
+    },
+    process.env.JWT_SECRET,
+    {
+      expiresIn: '7d'
+    }
+  );
+};
+
 
 router.post('/register', async (req, res, next) => {
   try {

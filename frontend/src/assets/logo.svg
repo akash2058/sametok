@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240">
+  <rect width="680" height="240" rx="12" fill="#0b0b0f"/>
+  <rect x="80" y="70" width="120" height="120" rx="28" fill="#16161d"/>
+  <polygon points="118,95 118,159 164,127" fill="#25f4ee" stroke="#25f4ee" stroke-width="8" stroke-linejoin="round"/>
+  <polygon points="126,101 126,165 172,133" fill="#fe2c55" stroke="#fe2c55" stroke-width="8" stroke-linejoin="round"/>
+  <polygon points="122,98 122,162 168,130" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+  <g font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="68" font-weight="500">
+    <text x="229" y="147" fill="#25f4ee">SameTok</text>
+    <text x="235" y="153" fill="#fe2c55">SameTok</text>
+    <text x="232" y="150" fill="#fff">SameTok</text>
+  </g>
+  <text x="234" y="186" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="14" fill="#9a9aa8">Share every moment</text>
+</svg>
